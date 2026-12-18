@@ -712,3 +712,33 @@ com.fasterxml.jackson.core.JsonParseException: Unexpected character ('}' (code 1
 2026-12-18 18:25:05 [main] INFO  io.javalin.Javalin - Javalin started in 964ms \o/
 2026-12-18 18:25:05 [main] INFO  io.javalin.Javalin - Listening on http://localhost:7070/api
 2026-12-18 18:25:05 [main] INFO  io.javalin.Javalin - You are running Javalin 7.2.3 (released August 11, 2026. Your Javalin version is 128 days old. Consider checking for a newer version.).
+2026-12-18 19:52:39 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.2.4.Final
+2026-12-18 19:52:39 [main] INFO  org.hibernate.cfg.Environment - HHH000406: Using bytecode reflection optimizer
+2026-12-18 19:52:40 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-12-18 19:52:40 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2026-12-18 19:52:40 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/gamelibrary]
+2026-12-18 19:52:40 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001001: Connection properties: {password=****, user=postgres}
+2026-12-18 19:52:40 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001003: Autocommit mode: false
+2026-12-18 19:52:40 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001115: Connection pool size: 20 (min=1)
+2026-12-18 19:52:41 [main] INFO  org.hibernate.orm.beans - HHH10005002: No explicit CDI BeanManager reference was passed to Hibernate, but CDI is available on the Hibernate ClassLoader.
+2026-12-18 19:52:41 [main] INFO  o.h.b.i.BytecodeProviderInitiator - HHH000021: Bytecode provider name : bytebuddy
+2026-12-18 19:52:43 [main] INFO  o.hibernate.orm.connections.access - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@7db40fd5] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2026-12-18 19:52:45 [main] INFO  io.javalin.Javalin - Starting Javalin ...
+2026-12-18 19:52:45 [main] INFO  org.eclipse.jetty.server.Server - jetty-12.1.12; built: 2026-08-03T22:37:55.389Z; git: 10dd3948f37767b84cc2c62358364f042e51dbbe; jvm 17.0.20.1+10-LTS
+2026-12-18 19:52:45 [main] INFO  o.e.j.s.DefaultSessionIdManager - Session workerName=node0
+2026-12-18 19:52:45 [main] INFO  o.e.j.server.handler.ContextHandler - Started oeje10s.ServletContextHandler@26d40c77{/api,/api,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@85ab964{STARTED}}
+2026-12-18 19:52:45 [main] INFO  o.e.j.e.s.ServletContextHandler - Started oeje10s.ServletContextHandler@26d40c77{/api,/api,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@85ab964{STARTED}}
+2026-12-18 19:52:45 [main] INFO  o.e.jetty.server.AbstractConnector - Started oejs.ServerConnector@e4ca109{HTTP/1.1, (http/1.1)}{0.0.0.0:7070}
+2026-12-18 19:52:45 [main] INFO  org.eclipse.jetty.server.Server - Started oejs.Server@15c16f19{STARTING}[12.1.12,sto=0] @227ms
+2026-12-18 19:52:45 [main] INFO  io.javalin.Javalin - 
+       __                  ___          _____
+      / /___ __   ______ _/ (_)___     /__  /
+ __  / / __ `/ | / / __ `/ / / __ \      / /
+/ /_/ / /_/ /| |/ / /_/ / / / / / /     / /
+\____/\__,_/ |___/\__,_/_/_/_/ /_/     /_/
+
+       https://javalin.io/documentation
+
+2026-12-18 19:52:45 [main] INFO  io.javalin.Javalin - Javalin started in 709ms \o/
+2026-12-18 19:52:45 [main] INFO  io.javalin.Javalin - Listening on http://localhost:7070/api
+2026-12-18 19:52:45 [main] INFO  io.javalin.Javalin - You are running Javalin 7.2.3 (released August 11, 2026. Your Javalin version is 128 days old. Consider checking for a newer version.).

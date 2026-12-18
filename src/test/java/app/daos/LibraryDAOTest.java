@@ -39,6 +39,7 @@ class LibraryDAOTest {
                 "Minecraft",
                 "Mojang",
                 LocalDate.of(2011, 11, 18),
+                "httpn.ces-smile-cE",
                 "Sandbox game"
         );
 
@@ -47,6 +48,7 @@ class LibraryDAOTest {
                 "Terraria",
                 "Re-Logic",
                 LocalDate.of(2011, 5, 16),
+                "httpn.ces-smile-cE",
                 "Adventure game"
         );
 

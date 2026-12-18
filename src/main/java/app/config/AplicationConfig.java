@@ -23,20 +23,20 @@ public class AplicationConfig {
     }
 
 
-
-    public void startServer(int port){
-
-        Javalin.create(config -> {
+    public Javalin startServer(int port) {
+        return Javalin.create(config -> {
             config.router.contextPath = "/api";
             config.routes.apiBuilder(routes.getRoutes());
             config.bundledPlugins.enableRouteOverview("/routes");
-       config.routes.exception(ValidationException.class, AplicationConfig::validationExceptionHandler);
-         config.routes.exception(ApiException.class, AplicationConfig::apiExceptionHandler);
-         config.routes.exception(Exception.class, AplicationConfig::exceptionHandler);
+
+            config.routes.exception(ValidationException.class, AplicationConfig::validationExceptionHandler);
+            config.routes.exception(ApiException.class, AplicationConfig::apiExceptionHandler);
+            config.routes.exception(Exception.class, AplicationConfig::exceptionHandler);
+
             config.routes.beforeMatched(ctx -> securityController.authenticate(ctx));
             config.routes.beforeMatched(ctx -> securityController.authorize(ctx));
-        }).start(port);
 
+        }).start(port);
     }
 
     private static void apiExceptionHandler(ApiException e, Context ctx){
