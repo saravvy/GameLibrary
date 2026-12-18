@@ -26,8 +26,17 @@ public class AplicationConfig {
     public Javalin startServer(int port) {
         return Javalin.create(config -> {
             config.router.contextPath = "/api";
+
+            config.bundledPlugins.enableCors(cors -> {
+                cors.addRule(it -> {
+                    it.allowHost("http://localhost:5174");
+                });
+            });
+
             config.routes.apiBuilder(routes.getRoutes());
             config.bundledPlugins.enableRouteOverview("/routes");
+
+
 
             config.routes.exception(ValidationException.class, AplicationConfig::validationExceptionHandler);
             config.routes.exception(ApiException.class, AplicationConfig::apiExceptionHandler);
