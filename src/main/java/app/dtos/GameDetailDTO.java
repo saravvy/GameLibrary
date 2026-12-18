@@ -12,5 +12,8 @@ public record GameDetailDTO(
         String released,
         @JsonProperty("description_raw")
         String descriptionRaw,
+        @JsonProperty("background_image")
+        String backgroundImage,
         List<DeveloperDTO> developers
+
 ) {}

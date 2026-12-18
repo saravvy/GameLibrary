@@ -23,6 +23,8 @@ public class Game {
     private String developer;
     private LocalDate dateReleased;
 
+    private String backgroundImage;
+
     @Column(columnDefinition = "TEXT")
     private String description;
 
@@ -31,6 +33,7 @@ public class Game {
         Game game = new Game();
         game.setName(dto.name());
         game.setDescription(dto.descriptionRaw());
+        game.setBackgroundImage(dto.backgroundImage());
 
         if (dto.released() != null && !dto.released().isBlank()) {
             game.setDateReleased(LocalDate.parse(dto.released()));

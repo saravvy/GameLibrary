@@ -8,7 +8,8 @@ public record GameDTO(
          String description,
          String released,
          Double rating,
-         String rawgId
+         String rawgId,
+         String backgroundImage
 
 ) {
 

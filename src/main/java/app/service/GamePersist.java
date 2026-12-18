@@ -48,7 +48,6 @@ public class GamePersist {
         ExecutorService executor = Executors.newFixedThreadPool(3);
         List<Future<Game>> futures = new ArrayList<>();
 
-
         for (GameDTO gameDTO : gameDTOs) {
             Callable<Game> task = () -> {
                 GameDetailDTO detail = httpClient.getGameDetails(gameDTO.id());

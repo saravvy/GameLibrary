@@ -37,12 +37,12 @@ POST http://localhost:7070/api/auth/login
 
 ###
 
-POST http://localhost:7070/api/library/8/games/1
+POST http://localhost:7070/api/library/8/games/2
 
 
 ###
 
-POST http://localhost:7070/api/library/8/games/1
+POST http://localhost:7070/api/library/8/games/25
 
 ###
 
