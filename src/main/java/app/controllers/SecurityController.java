@@ -56,8 +56,11 @@ public class SecurityController{
             String token = createToken(verifiedUser.getUsername(),verifiedUser.getRoleAsStrings());
 
 
-            node.put("token",token);
+            node.put("token", token);
+            node.put("id", verifiedUser.getId());
             node.put("username", verifiedUser.getUsername());
+            node.put("role", verifiedUser.getRoleAsStrings());
+
             ctx.json(node).status(200);
 
         } catch (EntityNotFoundException | ValidationException e){
@@ -81,8 +84,9 @@ public class SecurityController{
             String token = createToken(created.getUsername(),created.getRoleAsStrings());
 
 
-            node.put("token",token);
+            node.put("token", token);
             node.put("username", created.getUsername());
+            node.put("role", created.getRoleAsStrings());
             ctx.json(node).status(201);
 
         } catch (EntityExistsException e){
