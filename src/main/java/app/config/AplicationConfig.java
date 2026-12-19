@@ -30,6 +30,7 @@ public class AplicationConfig {
             config.bundledPlugins.enableCors(cors -> {
                 cors.addRule(it -> {
                     it.allowHost("http://localhost:5174");
+                    it.allowHost("https://games.saraelena.dk");
                 });
             });
 
