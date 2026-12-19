@@ -24,8 +24,13 @@ POST http://localhost:7070/api/auth/register
 
 GET http://localhost:7070/api/users
 
-###
 
+###
+GET http://localhost:7070/api/library/1
+
+###
+POST http://localhost:7070/api/library/1/games/3
+###
 POST http://localhost:7070/api/auth/login
 
 {

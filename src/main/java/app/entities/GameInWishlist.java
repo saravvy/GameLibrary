@@ -1,6 +1,7 @@
 package app.entities;
 
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -22,6 +23,7 @@ public class GameInWishlist {
 
     @ManyToOne
     @JoinColumn(name = "wishlist_id")
+    @JsonIgnore
     private Wishlist wishlist;
 
     @ManyToOne
