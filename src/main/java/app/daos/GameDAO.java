@@ -29,17 +29,39 @@ public class GameDAO implements IDAO<Game>{
 
     @Override
     public boolean remove(Game game) {
-        try(EntityManager em = emf.createEntityManager()){
-            Game found = em.find(Game.class, game.getId());
-            if(found == null)
-                throw new EntityNotFoundException("No entity found");
+        try (EntityManager em = emf.createEntityManager()) {
             em.getTransaction().begin();
-            em.remove(found);
-            em.getTransaction().commit();
-            System.out.println("Removal successfull!:)");
-            return true;
 
-        } }
+            Game found = em.find(Game.class, game.getId());
+
+            if (found == null) {
+                em.getTransaction().rollback();
+                throw new EntityNotFoundException("No entity found");
+            }
+
+            em.createQuery(
+                    "DELETE FROM Review r WHERE r.game.id = :gameId"
+            ).setParameter("gameId", found.getId()).executeUpdate();
+
+
+            em.createQuery(
+                    "DELETE FROM GameInLibrary gil WHERE gil.game.id = :gameId"
+            ).setParameter("gameId", found.getId()).executeUpdate();
+
+
+            em.createQuery(
+                    "DELETE FROM GameInWishlist giw WHERE giw.game.id = :gameId"
+            ).setParameter("gameId", found.getId()).executeUpdate();
+
+
+            em.remove(found);
+
+            em.getTransaction().commit();
+
+            System.out.println("Removal successful!");
+            return true;
+        }
+    }
 
     @Override
     public Game update(Game game) {
